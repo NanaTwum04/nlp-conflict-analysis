@@ -27,3 +27,6 @@ All output CSVs are saved to `./data/`:
 - `preprocessed_corpus.csv` — from Part B
 - `corpus_with_topics.csv` — from Part C
 - `corpus_with_sentiment.csv` — from Part D
+
+## Live Demo
+-https://nlp-conflict-analysis.streamlit.app/
